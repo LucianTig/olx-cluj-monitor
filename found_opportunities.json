@@ -39898,5 +39898,25 @@
     "location": "Cluj-Napoca - 16 noiembrie 2026",
     "url": "https://www.storia.ro/oferta/apartament-3-camere-n-zona-calea-turzii-IDJfsA",
     "found_at": "2026-11-26 17:26"
+  },
+  "312410963": {
+    "listing_id": "312410963",
+    "title": "0% comision | Garsoniera cu o camera, 33 mp | Manastur",
+    "price": 55000.0,
+    "area_sqm": 33.0,
+    "price_per_sqm": 1666.67,
+    "location": "Cluj-Napoca - 27 noiembrie 2026",
+    "url": "https://www.storia.ro/oferta/0-comision-garsoniera-cu-o-camera-33-mp-manastur-IDJnXA",
+    "found_at": "2026-11-30 19:47"
+  },
+  "312404669": {
+    "listing_id": "312404669",
+    "title": "Garsoniera la etaj intermediar langa Bogdan Voda- Grigore Alexandrescu",
+    "price": 85900.0,
+    "area_sqm": 30.0,
+    "price_per_sqm": 2863.33,
+    "location": "Cluj-Napoca - 27 noiembrie 2026",
+    "url": "https://www.storia.ro/oferta/garsoniera-la-etaj-intermediar-langa-bogdan-voda-grigore-alexandrescu-IDJnOr",
+    "found_at": "2026-11-30 19:47"
   }
 }
