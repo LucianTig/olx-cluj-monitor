@@ -43048,5 +43048,25 @@
     "location": "Cluj-Napoca - 30 decembrie 2026",
     "url": "https://www.storia.ro/ro/oferta/2-camere-l-decomandat-l-p-ta-marasti-l-2-balcoane-IDJ4GV",
     "found_at": "2027-01-01 15:27"
+  },
+  "312632356": {
+    "listing_id": "312632356",
+    "title": "Apartament 4 camere decomandate | Etaj Intermediar | Lift | Zona BIG",
+    "price": 240000.0,
+    "area_sqm": 80.0,
+    "price_per_sqm": 3000.0,
+    "location": "Cluj-Napoca - Azi la 14:00",
+    "url": "https://www.storia.ro/ro/oferta/apartament-4-camere-decomandate-etaj-intermediar-lift-zona-big-IDJqG8",
+    "found_at": "2027-01-02 14:09"
+  },
+  "313395354": {
+    "listing_id": "313395354",
+    "title": "Apartament cu 2 camere de vanzare si boxa la cheie in zona Manastur",
+    "price": 142990.0,
+    "area_sqm": 51.0,
+    "price_per_sqm": 2803.73,
+    "location": "Cluj-Napoca - Azi la 12:01",
+    "url": "https://www.storia.ro/ro/oferta/apartament-cu-2-camere-de-vanzare-si-boxa-la-cheie-in-zona-manastur-IDJC6j",
+    "found_at": "2027-01-02 14:09"
   }
 }
